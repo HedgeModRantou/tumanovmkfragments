@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">tumanovmkfragments</string>
+
+    <string name="btn_frag1">Fragment 1</string>
+    <string name="btn_frag2">Fragment 2</string>
+    <string name="btn_frag3">Fragment 3</string>
+
+    <string name="label_static">Method 1: static — &lt;fragment&gt; in XML</string>
+    <string name="label_dynamic">Method 2: dynamic — FragmentManager in Java</string>
+    <string name="label_fcv">Method 3: FragmentContainerView in XML</string>
+
+    <string name="frag1_title">Honkai: Star Rail</string>
+    <string name="frag1_desc">A turn-based RPG by HoYoverse.\nExplore the galaxy aboard the Astral Express.</string>
+
+    <string name="frag2_title">Counter</string>
+    <string name="frag2_desc">Tap + and − to change the value.\nThe value is preserved on screen rotation.</string>
+
+    <string name="frag3_title">Student Info</string>
+    <string name="frag3_label_group">Full name</string>
+    <string name="frag3_value_group">Tumanov M.K.</string>
+    <string name="frag3_label_subject">Group</string>
+    <string name="frag3_value_subject">UNBO-05-24</string>
+    <string name="frag3_label_teacher">Favourite subject</string>
+    <string name="frag3_value_teacher">Design and Development of Mobile Applications</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Файл: res/values-night/colors.xml -->
+<resources>
+    <color name="primary">#90CAF9</color>
+    <color name="secondary">#80CBC4</color>
+    <color name="accent">#80DEEA</color>
+
+    <color name="background">#121212</color>
+    <color name="card_bg">#1E1E1E</color>
+
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="frame_bg_text_color">#2C2C2C</color>
+</resources>

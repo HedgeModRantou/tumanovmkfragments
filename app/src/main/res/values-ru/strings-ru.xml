@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">tumanovmkfragments</string>
+
+    <string name="btn_frag1">Фрагмент 1</string>
+    <string name="btn_frag2">Фрагмент 2</string>
+    <string name="btn_frag3">Фрагмент 3</string>
+
+    <string name="label_static">Способ 1: статический — &lt;fragment&gt; в XML</string>
+    <string name="label_dynamic">Способ 2: динамический — FragmentManager в Java</string>
+    <string name="label_fcv">Способ 3: FragmentContainerView в XML</string>
+
+    <string name="frag1_title">Honkai: Star Rail</string>
+    <string name="frag1_desc">Пошаговая RPG от HoYoverse.\nИсследуй галактику на Астральном Экспрессе.</string>
+
+    <string name="frag2_title">Счётчик</string>
+    <string name="frag2_desc">Нажимай + и − чтобы изменить значение.\nЗначение сохраняется при повороте.</string>
+
+    <string name="frag3_title">Информация о студенте</string>
+    <string name="frag3_label_group">ФИО</string>
+    <string name="frag3_value_group">Туманов М.К.</string>
+    <string name="frag3_label_subject">Группа</string>
+    <string name="frag3_value_subject">УНБО-05-24</string>
+    <string name="frag3_label_teacher">Любимая дисциплина</string>
+    <string name="frag3_value_teacher">Проектирование и разработка мобильных приложений</string>
+</resources>
